@@ -21,7 +21,7 @@ export interface User extends Document {
     verifyCodeExpires: Date;
     isVerified: boolean;
     isAcceptingMessages: boolean;
-    messages: Message[];
+    messages: Message[]; 
 }
 
 const UserSchema: Schema<User> = new Schema({
